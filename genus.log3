@@ -1,0 +1,53 @@
+Cadence Genus(TM) Synthesis Solution.
+Copyright 2025 Cadence Design Systems, Inc. All rights reserved worldwide.
+Cadence and the Cadence logo are registered trademarks and Genus is a trademark
+of Cadence Design Systems, Inc. in the United States and other countries.
+
+[11:12:11.274233] Configured Lic search path (23.02-s006): 5280@14.139.1.126
+
+Version: 23.14-s090_1, built Wed Feb 26 21:19:50 PST 2025
+Options: -legacy_ui -files syn_nmc_dram.tcl 
+Date:    Thu Apr 30 11:12:11 2026
+Host:    vlsilab6.coeptech.ac.in (x86_64 w/Linux 5.14.0-611.47.1.el9_7.x86_64) (8cores*16cpus*1physical cpu*11th Gen Intel(R) Core(TM) i9-11900 @ 2.50GHz 16384KB) (15724540KB)
+PID:     7214
+OS:      Rocky Linux 9.7 (Blue Onyx)
+
+Checking out license: Genus_Synthesis
+[11:12:12.498130] Periodic Lic check successful
+[11:12:12.498139] Feature usage summary:
+[11:12:12.498139] Genus_Synthesis
+
+
+
+***********************************************************************************************************
+***********************************************************************************************************
+
+
+
+Finished executable startup (1 second elapsed).
+
+Loading tool scripts...Using chipware dir from user defined $CW_DIR environment variable set to /home/install/DDI231/GENUS231/tools.lnx86/lib/chipware
+Using chipware simulation model dir from user defined $CW_DIR_SIM environment variable set to /home/install/DDI231/GENUS231/tools.lnx86/lib/chipware/sim
+
+Finished loading tool scripts (11 seconds elapsed).
+
+#@ Processing -files option
+legacy_genus:/> source syn_nmc_dram.tcl
+  Setting attribute of root '/': 'lib_search_path' = /
+Error   : File error. [FILE-100] [set_attribute]
+        : Cannot open file '//tcbn65gplusbwp12twc.lib'. File not found.
+        : Make sure that the file is a readable regular file and has the specified name.
+Error   : File error. [FILE-100] [set_attribute]
+        : Cannot open file '//tcbn65gplusbwp12tbc.lib'. File not found.
+Error   : File error. [FILE-100] [set_attribute]
+        : Cannot open file '//tcbn65gplusbwp12ttc.lib'. File not found.
+Error   : A library file does not exist. [LBR-68] [set_attribute]
+        : File '//tcbn65gplusbwp12twc.lib //tcbn65gplusbwp12tbc.lib //tcbn65gplusbwp12ttc.lib' could not be found. File '<none>' was the last file that was successfully read in.
+        : Make sure that the library file exists or check for a typo in the file name.
+Error   : The data value for this attribute is invalid. [TUI-24] [set_attribute]
+        : The value '//tcbn65gplusbwp12twc.lib //tcbn65gplusbwp12tbc.lib //tcbn65gplusbwp12ttc.lib' cannot be set for attribute 'library'.
+        : To see the usage/description for this attribute, type '::legacy::set_attribute -h <attr_name> *' (in legacy UI mode) or 'help * <attr_name> -detail' (in CUI mode).
+1
+Encountered problems processing file: syn_nmc_dram.tcl
+WARNING: This version of the tool is 427 days old.
+legacy_genus:/> genus -legacy_ui -f syn_nmc_dram.tcl | tee log_nmc.log

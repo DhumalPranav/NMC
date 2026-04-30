@@ -1,0 +1,41 @@
+Cadence Genus(TM) Synthesis Solution.
+Copyright 2025 Cadence Design Systems, Inc. All rights reserved worldwide.
+Cadence and the Cadence logo are registered trademarks and Genus is a trademark
+of Cadence Design Systems, Inc. in the United States and other countries.
+
+[10:52:36.274313] Configured Lic search path (23.02-s006): 5280@14.139.1.126
+
+Version: 23.14-s090_1, built Wed Feb 26 21:19:50 PST 2025
+Options: -legacy_ui -files syn_nmc_dram.tcl 
+Date:    Thu Apr 30 10:52:36 2026
+Host:    vlsilab6.coeptech.ac.in (x86_64 w/Linux 5.14.0-611.47.1.el9_7.x86_64) (8cores*16cpus*1physical cpu*11th Gen Intel(R) Core(TM) i9-11900 @ 2.50GHz 16384KB) (15724540KB)
+PID:     6209
+OS:      Rocky Linux 9.7 (Blue Onyx)
+
+Checking out license: Genus_Synthesis
+[10:52:37.479184] Periodic Lic check successful
+[10:52:37.479192] Feature usage summary:
+[10:52:37.479193] Genus_Synthesis
+
+
+
+***********************************************************************************************************
+***********************************************************************************************************
+
+
+
+Finished executable startup (2 seconds elapsed).
+
+Loading tool scripts...
+Finished loading tool scripts (12 seconds elapsed).
+
+#@ Processing -files option
+legacy_genus:/> source syn_nmc_dram.tcl
+  Setting attribute of root '/': 'init_lib_search_path' = /path/to/tcbn65gplusbwp12t
+Error   : Cannot run MMMC commands in legacy_ui. [LBR-611] [read_libs]
+        : Cannot execute command read_libs in legacy_ui
+        : MMMC commands are disabled in legacy_ui.
+
+Encountered problems processing file: syn_nmc_dram.tcl
+WARNING: This version of the tool is 427 days old.
+legacy_genus:/> genus -legacy_ui -f syn_nmc_dram.tcl | tee log_nmc.log

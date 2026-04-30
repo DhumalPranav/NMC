@@ -1,0 +1,56 @@
+Cadence Genus(TM) Synthesis Solution.
+Copyright 2025 Cadence Design Systems, Inc. All rights reserved worldwide.
+Cadence and the Cadence logo are registered trademarks and Genus is a trademark
+of Cadence Design Systems, Inc. in the United States and other countries.
+
+[11:20:23.274249] Configured Lic search path (23.02-s006): 5280@14.139.1.126
+
+Version: 23.14-s090_1, built Wed Feb 26 21:19:50 PST 2025
+Options: -legacy_ui -files syn_nmc_dram.tcl 
+Date:    Thu Apr 30 11:20:23 2026
+Host:    vlsilab6.coeptech.ac.in (x86_64 w/Linux 5.14.0-611.47.1.el9_7.x86_64) (8cores*16cpus*1physical cpu*11th Gen Intel(R) Core(TM) i9-11900 @ 2.50GHz 16384KB) (15724540KB)
+PID:     7940
+OS:      Rocky Linux 9.7 (Blue Onyx)
+
+Checking out license: Genus_Synthesis
+[11:20:24.339096] Periodic Lic check successful
+[11:20:24.339099] Feature usage summary:
+[11:20:24.339104] Genus_Synthesis
+
+
+
+***********************************************************************************************************
+***********************************************************************************************************
+
+
+
+Finished executable startup (1 second elapsed).
+
+Loading tool scripts...Using chipware dir from user defined $CW_DIR environment variable set to /home/install/DDI231/GENUS231/tools.lnx86/lib/chipware
+Using chipware simulation model dir from user defined $CW_DIR_SIM environment variable set to /home/install/DDI231/GENUS231/tools.lnx86/lib/chipware/sim
+
+Finished loading tool scripts (10 seconds elapsed).
+
+#@ Processing -files option
+legacy_genus:/> source syn_nmc_dram.tcl
+  Setting attribute of root '/': 'lib_search_path' = /home/coep/Documents/RISC-V DATA/M_TECH_PROJ
+Error   : File error. [FILE-100] [set_attribute]
+        : Cannot open file '/home/coep/Documents/RISC-V'. File not found.
+        : Make sure that the file is a readable regular file and has the specified name.
+Error   : A library file does not exist. [LBR-68] [set_attribute]
+        : File '/home/coep/Documents/RISC-V' could not be found. File '<none>' was the last file that was successfully read in.
+        : Make sure that the library file exists or check for a typo in the file name.
+Error   : The data value for this attribute is invalid. [TUI-24] [set_attribute]
+        : The value '{/home/coep/Documents/RISC-V DATA/M_TECH_PROJ/tcbn65gplusbwp12twc.lib} {/home/coep/Documents/RISC-V DATA/M_TECH_PROJ/tcbn65gplusbwp12tbc.lib} {/home/coep/Documents/RISC-V DATA/M_TECH_PROJ/tcbn65gplusbwp12ttc.lib}' cannot be set for attribute 'library'.
+        : To see the usage/description for this attribute, type '::legacy::set_attribute -h <attr_name> *' (in legacy UI mode) or 'help * <attr_name> -detail' (in CUI mode).
+1
+Encountered problems processing file: syn_nmc_dram.tcl
+WARNING: This version of the tool is 427 days old.
+legacy_genus:/> exit
+
+Lic Summary:
+[11:22:27.265616] Cdslmd servers: cadence-c2s
+[11:22:27.265624] Feature usage summary:
+[11:22:27.265624] Genus_Synthesis
+
+Normal exit.
